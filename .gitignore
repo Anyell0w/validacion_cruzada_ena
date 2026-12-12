@@ -1,0 +1,11 @@
+# Entornos y cachés de Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# Configuración local de Positron / VS Code
+.vscode/
+.positron/
+# Datos intermedios (se regeneran con 01_carga_limpieza.py)
+data/processed/

@@ -1,0 +1,6 @@
+esquema,brier_cv,de
+KFold,0.06374,0.00192
+StratifiedKFold,0.06359,0.00398
+GroupKFold (provincia),0.06857,0.03028
+Temporal (año siguiente),0.08156,0.03197
+Anidada (5x5),0.06421,0.00201

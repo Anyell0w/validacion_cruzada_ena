@@ -1,0 +1,4 @@
+modelo,brier_cv,de,auc_cv
+Modelo nulo (prevalencia),0.0756,1e-05,0.5
+Árbol (profundidad 7),0.06364,0.00132,0.7477
+Regresión logística,0.07135,0.00055,0.71199

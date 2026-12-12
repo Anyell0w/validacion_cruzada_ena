@@ -1,6 +1,5 @@
 # %% [markdown]
 # # 03 - Partición simple (holdout 70/30) y su inestabilidad
-# Diapositivas 5-6: con una sola partición, el error estimado depende del azar.
 # Se repite la partición 70/30 cinco veces con el mismo modelo
 # (árbol de decisión de profundidad 4) y se compara el Brier (MSE) de validación:
 #   a) con todos los productores de Puno (~13 800);
